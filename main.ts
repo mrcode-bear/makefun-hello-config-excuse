@@ -4,8 +4,9 @@
 // file, written to /output/entry.txt with no trailing newline.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The joke: the agent treats a greeting like a production service, so the
-// config earns its 400 lines with retries, flags and a rollback plan.
+// Revised before submission: the joke is that the agent treats a greeting
+// like a production service, so the config earns its 400 lines with
+// retries, flags and a rollback plan.
 const LINE =
   "In my defense, print('hello world') had no observability: the 400-line config adds retries, feature flags and a rollback plan in case the world declines the greeting.";
 
